@@ -28,7 +28,5 @@ Example Branch Names
 - feature-assessment-rubric
 - feature-github-workflow
 - bugfix-learning-levels
-
-
-kssssiiiittt
+1234567890
 
